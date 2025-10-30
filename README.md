@@ -1,1 +1,2 @@
-# lumine_curses
+# Snake
+Snake game
